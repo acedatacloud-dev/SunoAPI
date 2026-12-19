@@ -2,7 +2,7 @@
 
 A listener requests an instrumental, closes the tab, and comes back a minute later. Their player should find the same recording. This guide submits one song-generation request to the Ace Data Cloud Suno API, keeps the receipt, and uses that receipt to retrieve the finished tracks.
 
-Published by Ace Data Cloud, this tutorial adapts the asynchronous job workflow from our engineering blog. It uses a receipt file so you can try the same sequence from two terminals. [Original article](https://platform.acedata.cloud/blog/suno-app-production-challenges-and-solutions)
+Published by Ace Data Cloud, this tutorial adapts the asynchronous job workflow from our engineering blog. It uses a receipt file so you can try the same sequence from two terminals. [Original article](https://platform.acedata.cloud/blog/suno-app-production-challenges-and-solutions?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=sunoapi_readme_source_blog)
 
 ## Submit the song once
 
